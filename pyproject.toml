@@ -1,0 +1,4 @@
+[project]
+name = "hozak"
+version = "0.1.0"
+description = "hozak: compact sql utility for schema diff (python)"
